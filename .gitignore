@@ -1,0 +1,79 @@
+# Project-specific
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Python virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# Jupyter
+.ipynb_checkpoints
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+
+# Logs and temp
+*.log
+tmp/
+temp/
+*.tmp
+
+# Python caches
+.cache/
+.pytest_cache/
+
+# Data and results (do NOT commit large data/results)
+data/
+BraTS2020/
+datasets/
+dataset/
+raw_data/
+processed_data/
+results/
+outputs/
+preds/
+figures/
+models/
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.h5
+
+# Medical imaging formats (very large)
+*.nii
+*.nii.gz
+*.mhd
+*.raw
+
+# Compressed archives often huge
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+
+# package managers
+node_modules/
+dist/
+
+# pip/conda caches
+~/.cache/pip
+~/.conda
+
+# gradle / java caches (if present)
+.gradle/
+
+# system Temp
+C:\Windows\Temp
+
+# Git LFS attributes file (if you use LFS)
+.gitattributes
